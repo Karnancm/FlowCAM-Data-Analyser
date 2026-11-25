@@ -70,11 +70,11 @@ The software package includes the following components:
 
 Download the Windows application:
 
-[Download FlowCAM Data Analyser – Windows executable](INSERT_GITHUB_RELEASE_LINK)
+[Download FlowCAM Data Analyser – Windows executable](https://github.com/Karnancm/FlowCAM-Data-Analyser/releases/tag/flowcam)
 
 Source code:
 
-[View Python source code](INSERT_GITHUB_REPOSITORY_LINK)
+[View Python source code](https://github.com/Karnancm/FlowCAM-Data-Analyser)
 
  4. System Requirements
 
@@ -206,7 +206,7 @@ For questions, bug reports or suggestions concerning the software, please use th
 
 Project: FlowCAM Data Analyser
 
-Repository: [Insert GitHub repository link]
+Repository: (https://github.com/Karnancm/FlowCAM-Data-Analyser]
 
 ---
 

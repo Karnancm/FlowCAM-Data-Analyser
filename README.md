@@ -63,10 +63,10 @@ The software package includes the following components:
 
 | Component | Description |
 |---|---|
-| Windows executable (.exe) | Ready-to-run desktop application |
-| Python source code (.py) | Application source code |
-| Sample dataset | Representative FlowCAM input files |
-| Example outputs | Illustrative processed and classified results |
+| Windows executable (FlowCAM_Analyzer.exe) | Ready-to-run desktop application |
+| Python source code (FlowCam_Analyzer.py) | Application source code |
+| Sample dataset (test1) | Representative FlowCAM input files |
+| Example outputs (test_Particles.csv, test_Summary.csv)| Illustrative processed and classified results |
 
 Download the Windows application:
 
